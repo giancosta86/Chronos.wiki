@@ -1,0 +1,1 @@
+This section will provide a brief introduction and explanation, but the [language grammar](https://github.com/giancosta86/Chronos/blob/master/src/main/antlr/Chronos.g4) is the only unambiguous syntactic reference.
